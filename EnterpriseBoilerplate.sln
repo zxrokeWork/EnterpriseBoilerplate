@@ -1,0 +1,60 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31912.275
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnterpriseApi.Domain", "src/EnterpriseApi.Domain/EnterpriseApi.Domain.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnterpriseApi.Contracts", "src/EnterpriseApi.Contracts/EnterpriseApi.Contracts.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnterpriseApi.Shared", "src/EnterpriseApi.Shared/EnterpriseApi.Shared.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E03}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnterpriseApi.Common", "src/EnterpriseApi.Common/EnterpriseApi.Common.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnterpriseApi.Application", "src/EnterpriseApi.Application/EnterpriseApi.Application.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E05}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnterpriseApi.Persistence", "src/EnterpriseApi.Persistence/EnterpriseApi.Persistence.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E06}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnterpriseApi.Identity", "src/EnterpriseApi.Identity/EnterpriseApi.Identity.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E07}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnterpriseApi.Infrastructure", "src/EnterpriseApi.Infrastructure/EnterpriseApi.Infrastructure.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E08}"
+EndProject
+Project("{8BB2217D-0F2D-49D1-97BC-3654ED321F3B}") = "EnterpriseApi.API", "src/EnterpriseApi.API/EnterpriseApi.API.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E09}"
+EndProject
+Project("{8BB2217D-0F2D-49D1-97BC-3654ED321F3B}") = "EnterpriseApi.Worker", "src/EnterpriseApi.Worker/EnterpriseApi.Worker.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E0A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnterpriseApi.UnitTests", "tests/EnterpriseApi.UnitTests/EnterpriseApi.UnitTests.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnterpriseApi.IntegrationTests", "tests/EnterpriseApi.IntegrationTests/EnterpriseApi.IntegrationTests.csproj", "{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E0C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E03}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E03}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B2C9C8A-8F6D-4E2A-9F6D-1A2B3C4D5E0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+EndGlobal

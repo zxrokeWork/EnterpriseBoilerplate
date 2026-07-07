@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\EnterpriseApi.Application\EnterpriseApi.Application.csproj" />
+    <ProjectReference Include="..\EnterpriseApi.Infrastructure\EnterpriseApi.Infrastructure.csproj" />
+    <ProjectReference Include="..\EnterpriseApi.Contracts\EnterpriseApi.Contracts.csproj" />
+    <ProjectReference Include="..\EnterpriseApi.Identity\EnterpriseApi.Identity.csproj" />
+    <ProjectReference Include="..\EnterpriseApi.Shared\EnterpriseApi.Shared.csproj" />
+    <ProjectReference Include="..\EnterpriseApi.Common\EnterpriseApi.Common.csproj" />
+  </ItemGroup>
+</Project>

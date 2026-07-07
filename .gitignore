@@ -1,0 +1,18 @@
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.log
+*.vspscc
+*.db
+.nuget/packages/
+Dockerfile
+docker-compose.override.yml
+.env
+.env.*
+# Resharper
+_ReSharper*
+*.[Rr]e[sS]harper
